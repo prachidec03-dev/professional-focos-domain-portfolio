@@ -286,6 +286,18 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
 @media (prefers-reduced-motion:reduce){.e2bar i{transition:none}.e2.now .e2dot{animation:none}}
 @media (max-width:1000px){.edu2{grid-template-columns:1fr 1fr}.edu2:before{display:none}}
 @media (max-width:560px){.edu2{grid-template-columns:1fr}.e2card{padding:22px}}
+.imp{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media (max-width:1100px){.imp{grid-template-columns:1fr 1fr!important}}
+@media (max-width:560px){.imp{grid-template-columns:1fr!important}}
+.im .ph.stat{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(135deg,#1E4D40,#2E6B5A);color:#fff;cursor:default}
+.im .ph.stat b{font:700 clamp(34px,3.4vw,46px)/1 var(--serif)}
+.im .ph.stat span{font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#CFE6DC}
+.skills{margin-top:34px;display:grid;grid-template-columns:2fr 1fr;gap:28px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.skills ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{padding:8px 14px;border-radius:999px;background:var(--paper2);border:1px solid var(--line);font-size:14.5px;transition:transform .2s,background .2s}
+.skills li:hover{transform:translateY(-2px);background:#FBE1D6}
+.skills .tools li{background:#E3EEE9;border-color:#C9DDD4;color:#1E4D40;font-weight:600}
+@media (max-width:760px){.skills{grid-template-columns:1fr}}
 .dmore{margin-top:6px}
 .dmore summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font:600 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--terraText);padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper2);min-height:44px}
 .dmore summary::-webkit-details-marker{display:none}
@@ -401,8 +413,8 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
           <div><b>1</b><span>international intern onboarded</span></div>
         </div>
         <details class="dmore"><summary>What I did, in detail</summary><div class="grp">
-          <div><h4>People</h4><ul><li>Helped screen candidates and coordinate interviews across 5 recruitment drives</li><li>Helped new volunteers settle into their teams</li></ul></div>
-          <div><h4>Partners</h4><ul><li>Pitched AIESEC to companies as a partner</li><li>Onboarded Minh, an international intern from Vietnam, from her interview to her flight home</li></ul></div>
+          <div><h4>People</h4><ul><li>Helped screen candidates and coordinate interviews across 5 recruitment drives</li><li>Helped up to 5 new volunteers settle into their teams</li></ul></div>
+          <div><h4>Partners</h4><ul><li>Built a pipeline of 10+ companies by pitching AIESEC internship partnerships</li><li>Onboarded Minh, an international intern from Vietnam, from her interview to her flight home</li></ul></div>
         </div></details>
       </div>
       <aside class="aside">
@@ -542,7 +554,7 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
 
     <div class="pit reveal" id="race">
       <div class="pit-head">
-        <div><p class="label" style="color:#F2B84B">Team venture · Jul – Aug 2026 · Outclass Dropshipping Challenge</p><h3>Retroadda: <em>₹0 to ~₹2 lakh</em> in 2 months</h3><p>We ran a live RC-car store, online and at the mela. My part: running orders and keeping the website live.</p></div>
+        <div><p class="label" style="color:#F2B84B">Team venture · Jul – Aug 2026 · Outclass Dropshipping Challenge</p><h3>Retroadda: <em>₹0 to ~₹2 lakh</em> in 2 months</h3><p>We ran a live RC-car store, online and at the mela. My part: running orders and keeping the website live. We bought wholesale at Sadar Bazaar to protect our margins, and I ran our mela stall end to end.</p></div>
         <a class="btn ghost" href="https://retroadda.store" target="_blank" rel="noopener" style="color:#fff;border-color:#3A434E">retroadda.store ↗</a>
       </div>
       <div class="pit-grid">
@@ -609,6 +621,7 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
         <dl class="kv">
           <dt>Idea</dt><dd>Virtual Indian train journeys: real window footage, regional songs, live weather at every station and a stamp book to fill.</dd>
           <dt>Why</dt><dd>I wanted to see if a website could make people feel something. I built it, put it on Instagram and tracked who came.</dd>
+          <dt>Shown at</dt><dd>Masters' Union Demo Day, with sign-in and visitor analytics built in.</dd>
         </dl>
         <div class="ticket"><b>81</b><span>people visited in its first month (Microsoft Clarity, 17 Oct – 15 Nov 2026), with ₹0 spent on marketing</span></div>
       </div>
@@ -698,7 +711,7 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
       <article class="file reveal" data-k="strat" data-tab="NSUT DELHI · MAUDRIK V7.0"><span class="res">STAGE 2</span><h4>Make the Leak Worthless</h4><p class="q">Design a 10-year national examination security architecture for India.</p><details class="ans"><summary>Our answer</summary><p>A national body assembles and delivers secure papers while exam bodies keep academic control; every exam runs on several equivalent versions, so one leak exposes one version; a tamper-evident record tracks each handover, and a ₹566 crore pilot proves it first.</p></details><div class="decks"><button type="button" class="deck-btn" data-deck="maudrik" data-n="10" data-pad="2" data-pdf="decks/make-the-leak-worthless.pdf" data-title="Make the Leak Worthless · Maudrik V7.0"><span class="thumb" style="background-image:url(decks/maudrik/s-01.jpg)"></span>Flip the deck <small>10 slides</small></button></div><span class="team">Consilium'26 · team entry</span></article>
       <article class="file reveal" data-k="strat" data-tab="UNSTOP · PROJECT ELEVATE"><span class="res">SOLO · SUBMITTED</span><h4>Win them at the stall. Keep them with the dabba.</h4><p class="q">A family snack kitchen sells to strangers at a Lohri stall for the first time. How do they keep those buyers?</p><details class="ans"><summary>My answer</summary><p>A ₹79 taster pack lowers the risk of a first try, then a ₹99 steel Refill Dabba and a weekly Society Snack Day on WhatsApp turn nearby families into monthly reorders.</p></details><div class="decks"><button type="button" class="deck-btn" data-deck="elevate" data-n="10" data-pad="2" data-pdf="decks/gud-and-ghee-festival-stall.pdf" data-title="Gud &amp; Ghee · Project Elevate"><span class="thumb" style="background-image:url(decks/elevate/s-01.jpg)"></span>Flip my deck <small>10 slides</small></button></div><span class="team">Solo entry · Case 5 · result awaited</span></article>
       <article class="file reveal" data-k="odc" data-tab="MASTERS' UNION · ONE DAY CHALLENGE"><span class="res">TOP 20 OF 85</span><h4>From a 92-Day Hole to a ₹1.79 Cr Engine</h4><p class="q">Fill a youth-hostel chain's beds in the July–September lull, without discounting.</p><details class="ans"><summary>Our answer</summary><p>A long-stay residency strategy for people whose calendars are empty that season, led by competitive-exam aspirants on study stays, with freshers and creators next.</p></details><div class="decks"><button type="button" class="deck-btn" data-deck="gostops" data-n="18" data-pad="2" data-pdf="decks/gostops-92-day-hole.pdf" data-title="goSTOPS · One Day Challenge"><span class="thumb" style="background-image:url(decks/gostops/s-01.jpg)"></span>Flip the deck <small>18 slides</small></button></div><span class="team">goSTOPS · five-person team · built in one day</span></article>
-      <article class="file has-pic reveal" data-k="odc" data-tab="MASTERS' UNION · ONE DAY CHALLENGE"><span class="res">TOP 10 OF 40</span><h4>Wow! Munchies</h4><p class="q">Pick the next FMCG category for Wow! Momo, and prove it can win there.</p><details class="ans"><summary>Our answer</summary><p>Baked, never-fried snacks in bold Asian street flavours for the 5 pm and late-night craving, carried by the momo memory 850+ stores already built.</p></details><div class="decks"><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip the deck <small>17 slides</small></button></div><span class="team">Consumer Behaviour · team · built in one day</span><img class="fthumb" src="wow-momo-thumb.jpg" alt="Prachi's team presenting the Wow! Munchies pitch" loading="lazy"></article>
+      <article class="file has-pic reveal" data-k="odc" data-tab="MASTERS' UNION · ONE DAY CHALLENGE"><span class="res">TOP 10 OF 40</span><h4>Wow! Munchies</h4><p class="q">Pick the next FMCG category for Wow! Momo, and prove it can win there.</p><details class="ans"><summary>Our answer</summary><p>Baked, never-fried snacks in bold Asian street flavours for the 5 pm and late-night craving, carried by the momo memory 850+ stores already built. We backed it with a 50-person survey that mapped 27 brand associations.</p></details><div class="decks"><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip the deck <small>17 slides</small></button></div><span class="team">Consumer Behaviour · team · built in one day</span><img class="fthumb" src="wow-momo-thumb.jpg" alt="Prachi's team presenting the Wow! Munchies pitch" loading="lazy"></article>
     </div>
   </div>
 </section>
@@ -729,12 +742,16 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
 </style>
 <section class="sec" id="certs">
   <div class="wrap">
-    <div class="sh reveal"><span class="no"><b>06</b><small>Certifications</small></span><div><h2>Certifications: <span class="mark">learning on the side</span></h2><p>Short programmes I finished alongside work and the PGP. Tap any certificate to see it full size.</p></div></div>
+    <div class="sh reveal"><span class="no"><b>06</b><small>Certifications</small></span><div><h2>Certifications: <span class="mark">learning on the side</span></h2><p>Short courses I finished alongside work and the PGP, plus the skills and tools I use. Tap a certificate to see it.</p></div></div>
     <div class="certs">
-      <article class="ct reveal"><button type="button" class="fr" data-view="certs2/mckinsey-forward.jpg" data-title="McKinsey.org Forward · completion certificate"><img src="certs2/mckinsey-forward.jpg" alt="McKinsey Forward Program certificate" loading="lazy"></button><small>MCKINSEY &amp; COMPANY</small><b>Forward Program</b><span>Jun 2026</span></article>
+      <article class="ct reveal"><button type="button" class="fr" data-view="certs2/mckinsey-forward.jpg" data-title="McKinsey.org Forward · completion certificate"><img src="certs2/mckinsey-forward.jpg" alt="McKinsey Forward Program certificate" loading="lazy"></button><small>MCKINSEY &amp; COMPANY</small><b>Forward Program</b><span>Jun 2026 · used its structured problem-solving on case work like goSTOPS</span></article>
       <article class="ct reveal"><button type="button" class="fr" data-view="certs/uniathena-strategic-hrm.jpg|certs/uniathena-hrm.jpg" data-title="UniAthena · 2 certificates"><img src="certs/uniathena-strategic-hrm.jpg" alt="UniAthena certificate: Basics of Strategic HRM" loading="lazy"></button><small>UNIATHENA</small><b>Strategic HRM · HRM basics</b><span>Feb 2026</span></article>
       <article class="ct reveal"><button type="button" class="fr" data-view="certs2/alison-diploma.jpg" data-title="Alison · Diploma in Human Resources (CPD credited)"><img src="certs2/alison-diploma.jpg" alt="Alison Diploma in Human Resources" loading="lazy"></button><small>ALISON ACADEMY</small><b>Diploma in Human Resources</b><span>Apr 2026</span></article>
       <article class="ct reveal"><button type="button" class="fr" data-view="certs2/google-business-communication.jpg" data-title="Google · Business Communication, passed 20 Jan 2026"><img src="certs2/google-business-communication.jpg" alt="Google Business Communication course passed" loading="lazy"></button><small>GOOGLE DIGITAL GARAGE</small><b>Business Communication</b><span>Jan 2026</span></article>
+    </div>
+    <div class="skills reveal">
+      <div><p class="label">Skills</p><ul><li>Stakeholder management</li><li>Cross-functional work</li><li>End-to-end ownership</li><li>Escalations</li><li>Quality control</li><li>Structured problem-solving</li><li>Business reporting</li><li>Adaptability</li></ul></div>
+      <div><p class="label">Tools</p><ul class="tools"><li>MS Excel</li><li>MS PowerPoint</li><li>Google Workspace</li><li>Canva</li><li>AI tools: Claude, ChatGPT</li></ul></div>
     </div>
   </div>
 </section>
@@ -743,9 +760,10 @@ details.ans{margin:12px 0 4px}details.ans summary{cursor:pointer;list-style:none
   <div class="wrap">
     <div class="sh reveal"><span class="no"><b>07</b><small>Impact</small></span><div><h2>Impact, <span class="mark">outside the job</span></h2></div></div>
     <div class="imp">
-      <article class="im reveal"><button type="button" class="ph" data-view="hros-core-team.jpg|human-factor-event.jpg" data-title="HROS Club · Masters' Union"><img src="hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 25%"><span class="count">2 photos</span></button><small class="label">HROS CLUB · SINCE AUG 2026</small><h4>Core Member, founding batch</h4><p>Part of the first core team of Masters' Union's HR &amp; OS club: people, culture, strategy.</p><div style="padding:0 8px"><button type="button" class="deck-btn" data-deck="caseunion" data-n="19" data-pad="2" data-pdf="decks/case-union-sponsorship.pdf" data-title="Case Union 4.0 · sponsorship deck for the HROS club"><span class="thumb" style="background-image:url(decks/caseunion/s-01.jpg)"></span>Case Union 4.0 sponsor deck <small>19 slides</small></button></div></article>
+      <article class="im reveal"><button type="button" class="ph" data-view="hros-core-team.jpg|human-factor-event.jpg" data-title="HROS Club · Masters' Union"><img src="hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 25%"><span class="count">2 photos</span></button><small class="label">HROS CLUB · SINCE AUG 2026</small><h4>Core Member, founding batch</h4><p>1 of 4 core members in Masters' Union's first HR &amp; OS club. I drafted the club's strategy note: our vision and roadmap for the founding batch.</p><div style="padding:0 8px"><button type="button" class="deck-btn" data-deck="caseunion" data-n="19" data-pad="2" data-pdf="decks/case-union-sponsorship.pdf" data-title="Case Union 4.0 · sponsorship deck for the HROS club"><span class="thumb" style="background-image:url(decks/caseunion/s-01.jpg)"></span>Case Union 4.0 sponsor deck <small>19 slides</small></button></div></article>
       <article class="im reveal"><button type="button" class="ph" data-view="bny-volunteer-1.jpg|bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="bny-volunteer-2-crop.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 20%"><span class="count">2 photos</span></button><small class="label">BANK OF NEW YORK PERSHING · CSR</small><h4>A 20-volunteer drive at SOFOSH</h4><p>Co-organised a volunteering drive that brought 20 colleagues to SOFOSH, Pune, supporting childcare.</p></article>
-      <article class="im reveal"><button type="button" class="ph" data-view="seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small class="label">COMMUNITY · 19 MAY 2026</small><h4>200 seed balls</h4><p>Made 200 seed balls in a community sustainability drive. <button type="button" class="linkbtn" data-view="certs2/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
+      <article class="im reveal"><button type="button" class="ph" data-view="seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small class="label">COMMUNITY · 19 MAY 2026</small><h4>200 seed balls</h4><p>Made 200 seed balls in a community sustainability drive, and supported 2 blood-donation drives. <button type="button" class="linkbtn" data-view="certs2/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
+          <article class="im reveal"><div class="ph stat" aria-hidden="true"><b>₹12–15K</b><span>in 2 days · 200+ customers</span></div><small class="label">COLLEGE FEST</small><h4>A 2-day stall, run end to end</h4><p>Ran a stall at a college fest for two days: setup, selling and cash. It made ₹12–15K from 200+ customers.</p></article>
     </div>
   </div>
 </section>
@@ -946,7 +964,7 @@ $('#cvOpen').onclick=full;$('#pFull').onclick=full;
 $$('[data-print]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('ask').scrollIntoView({behavior:reduce?'auto':'smooth'});const c=$('#cvmini');c.classList.remove('flash');setTimeout(()=>c.classList.add('flash'),reduce?0:700);}));
 
 /* word link: hosted copy on Claude, file on GitHub Pages */
-{const d=$('#docxLink');if(d&&!/github\.io$/.test(location.hostname)&&location.protocol!=='file:'){d.href=d.dataset.alt;}}
+
 /* copy email */
 $('#copyEmail').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const b=e.currentTarget;try{navigator.clipboard.writeText('prachi.purohit2027@mastersunion.org').then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1600);},()=>{b.textContent='Select the address';});}catch(err){b.textContent='Select the address';}});
 }
